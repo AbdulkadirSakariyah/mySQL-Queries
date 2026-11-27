@@ -1,0 +1,4 @@
+Use eko_ride;
+
+SELECT *
+FROM RIDES, DRIVERS
